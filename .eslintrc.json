@@ -1,0 +1,10 @@
+{
+  "root": true,
+  "extends": ["next/core-web-vitals", "turbo", "prettier"],
+  "plugins": ["sonarjs", "unicorn"],
+  "rules": {
+    "no-console": "warn",
+    "sonarjs/no-duplicate-string": "error",
+    "unicorn/filename-case": ["error", { "case": "kebabCase" }]
+  }
+}

@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+/.pnpm-store
+
+# next.js
+/.next/
+/out/
+
+# turbo
+.turbo
+
+# misc
+.DS_Store
+*.pem
+playwright-report/
+test-results/
+
+# debug
+pnpm-debug.log*
+
+# local env files
+.env
+.env*.local

@@ -1,0 +1,36 @@
+{
+  "name": "vibe-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "format": "prettier --write .",
+    "lint": "eslint . --fix",
+    "check-types": "pnpm --filter \"./**\" -- exec tsc --noEmit",
+    "test:e2e": "playwright test",
+    "validate": "pnpm format && pnpm lint && pnpm check-types && pnpm test:e2e",
+    "prepare": "husky install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.16.1",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@typescript-eslint/eslint-plugin": "^8.43.0",
+    "@typescript-eslint/parser": "^8.43.0",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "eslint": "^9.35.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-sonarjs": "^3.0.5",
+    "eslint-plugin-unicorn": "^61.0.2",
+    "husky": "^9.1.7",
+    "playwright-bdd": "^8.4.1",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  }
+}
